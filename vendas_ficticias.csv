@@ -1,0 +1,1868 @@
+Data,Produto,Valor_Venda
+2024-01-01,Monitor 24pol,198.22
+2024-01-01,SSD 1TB,198.19
+2024-01-01,Teclado Mecanico,105.18
+2024-01-02,Teclado Mecanico,668.34
+2024-01-02,Monitor 24pol,103.59
+2024-01-02,SSD 1TB,735.9
+2024-01-02,SSD 1TB,941.63
+2024-01-03,Teclado Mecanico,339.03
+2024-01-03,Notebook Gamer,548.52
+2024-01-04,Webcam Full HD,413.34
+2024-01-04,Notebook Gamer,984.07
+2024-01-04,Caixa de Som,493.42
+2024-01-04,Fone Bluetooth,866.94
+2024-01-05,Cadeira Gamer,585.12
+2024-01-05,Teclado Mecanico,62.6
+2024-01-05,Webcam Full HD,945.09
+2024-01-06,Webcam Full HD,142.79
+2024-01-06,Caixa de Som,700.02
+2024-01-07,Cadeira Gamer,913.85
+2024-01-07,SSD 1TB,295.84
+2024-01-07,Fone Bluetooth,679.4
+2024-01-08,Mouse Sem Fio,569.37
+2024-01-08,Mouse Sem Fio,225.61
+2024-01-09,Smartphone X10,740.91
+2024-01-09,Smartphone X10,425.39
+2024-01-09,Caixa de Som,930.33
+2024-01-10,Cadeira Gamer,852.31
+2024-01-10,Webcam Full HD,759.95
+2024-01-10,SSD 1TB,963.11
+2024-01-11,Teclado Mecanico,966.99
+2024-01-11,SSD 1TB,626.68
+2024-01-11,Caixa de Som,312.2
+2024-01-12,Notebook Gamer,64.85
+2024-01-13,SSD 1TB,425.14
+2024-01-14,SSD 1TB,742.56
+2024-01-14,Fone Bluetooth,782.71
+2024-01-14,Notebook Gamer,120.34
+2024-01-14,SSD 1TB,390.54
+2024-01-15,Cadeira Gamer,857.54
+2024-01-16,Cadeira Gamer,310.99
+2024-01-16,Cadeira Gamer,611.73
+2024-01-16,Smartphone X10,685.4
+2024-01-16,Notebook Gamer,682.63
+2024-01-17,Notebook Gamer,973.13
+2024-01-17,Fone Bluetooth,856.47
+2024-01-17,Teclado Mecanico,735.64
+2024-01-18,Cadeira Gamer,74.15
+2024-01-18,Webcam Full HD,152.5
+2024-01-18,Caixa de Som,79.86
+2024-01-19,Notebook Gamer,912.19
+2024-01-19,Monitor 24pol,286.83
+2024-01-19,Monitor 24pol,439.86
+2024-01-20,Fone Bluetooth,817.71
+2024-01-20,Monitor 24pol,203.16
+2024-01-20,Cadeira Gamer,933.21
+2024-01-21,Teclado Mecanico,877.89
+2024-01-22,Webcam Full HD,455.75
+2024-01-22,Cadeira Gamer,266.54
+2024-01-22,Monitor 24pol,352.1
+2024-01-22,Caixa de Som,154.55
+2024-01-23,Webcam Full HD,535.21
+2024-01-23,Fone Bluetooth,446.54
+2024-01-23,Cadeira Gamer,261.0
+2024-01-23,Mouse Sem Fio,163.87
+2024-01-24,SSD 1TB,433.64
+2024-01-24,Mouse Sem Fio,111.65
+2024-01-24,SSD 1TB,291.22
+2024-01-24,Webcam Full HD,284.53
+2024-01-25,Smartphone X10,190.68
+2024-01-25,Fone Bluetooth,997.85
+2024-01-25,Notebook Gamer,303.44
+2024-01-26,Mouse Sem Fio,377.82
+2024-01-26,Smartphone X10,81.4
+2024-01-27,Fone Bluetooth,696.67
+2024-01-28,Caixa de Som,986.37
+2024-01-29,Cadeira Gamer,275.76
+2024-01-29,Monitor 24pol,741.81
+2024-01-29,Cadeira Gamer,399.39
+2024-01-29,SSD 1TB,650.69
+2024-01-30,Mouse Sem Fio,193.18
+2024-01-30,Notebook Gamer,532.79
+2024-01-31,Fone Bluetooth,725.59
+2024-01-31,Monitor 24pol,819.03
+2024-01-31,Monitor 24pol,381.23
+2024-01-31,Fone Bluetooth,141.37
+2024-02-01,Notebook Gamer,427.69
+2024-02-02,Notebook Gamer,248.62
+2024-02-02,Smartphone X10,691.91
+2024-02-02,SSD 1TB,748.46
+2024-02-03,Caixa de Som,676.98
+2024-02-03,Fone Bluetooth,826.36
+2024-02-03,Cadeira Gamer,577.44
+2024-02-04,Notebook Gamer,905.4
+2024-02-04,Smartphone X10,651.45
+2024-02-04,Notebook Gamer,372.08
+2024-02-04,Teclado Mecanico,381.75
+2024-02-05,Mouse Sem Fio,203.55
+2024-02-05,SSD 1TB,129.93
+2024-02-05,Monitor 24pol,659.93
+2024-02-05,Fone Bluetooth,790.88
+2024-02-06,SSD 1TB,601.65
+2024-02-06,Monitor 24pol,403.67
+2024-02-07,Fone Bluetooth,974.98
+2024-02-08,Smartphone X10,707.3
+2024-02-08,Smartphone X10,669.36
+2024-02-09,Monitor 24pol,726.57
+2024-02-10,Teclado Mecanico,219.88
+2024-02-11,Cadeira Gamer,565.41
+2024-02-11,Fone Bluetooth,533.37
+2024-02-11,SSD 1TB,342.66
+2024-02-11,Notebook Gamer,654.52
+2024-02-12,Mouse Sem Fio,897.44
+2024-02-12,Mouse Sem Fio,423.44
+2024-02-13,Teclado Mecanico,517.89
+2024-02-13,Notebook Gamer,235.48
+2024-02-13,Smartphone X10,598.06
+2024-02-14,Fone Bluetooth,593.4
+2024-02-15,Notebook Gamer,401.65
+2024-02-15,Notebook Gamer,64.68
+2024-02-15,Teclado Mecanico,931.9
+2024-02-15,Mouse Sem Fio,456.77
+2024-02-16,Fone Bluetooth,981.32
+2024-02-17,Teclado Mecanico,211.02
+2024-02-17,Cadeira Gamer,578.96
+2024-02-17,Notebook Gamer,939.35
+2024-02-17,Fone Bluetooth,711.23
+2024-02-18,Mouse Sem Fio,883.5
+2024-02-18,Cadeira Gamer,753.73
+2024-02-18,SSD 1TB,183.08
+2024-02-18,Smartphone X10,542.41
+2024-02-19,Webcam Full HD,717.36
+2024-02-20,Cadeira Gamer,819.61
+2024-02-20,Caixa de Som,873.72
+2024-02-20,Cadeira Gamer,917.58
+2024-02-20,Caixa de Som,535.78
+2024-02-21,Monitor 24pol,808.38
+2024-02-22,SSD 1TB,716.87
+2024-02-23,Fone Bluetooth,466.55
+2024-02-23,Cadeira Gamer,688.42
+2024-02-23,Smartphone X10,361.75
+2024-02-23,Smartphone X10,197.29
+2024-02-24,Caixa de Som,287.74
+2024-02-24,Mouse Sem Fio,867.38
+2024-02-25,Mouse Sem Fio,360.32
+2024-02-25,Mouse Sem Fio,560.23
+2024-02-26,Teclado Mecanico,849.92
+2024-02-26,Teclado Mecanico,234.66
+2024-02-26,Cadeira Gamer,440.79
+2024-02-26,Monitor 24pol,714.54
+2024-02-27,Monitor 24pol,805.43
+2024-02-27,Smartphone X10,307.29
+2024-02-27,Caixa de Som,467.02
+2024-02-27,Fone Bluetooth,124.53
+2024-02-28,Caixa de Som,964.52
+2024-02-29,Webcam Full HD,214.63
+2024-02-29,Teclado Mecanico,198.62
+2024-02-29,Notebook Gamer,287.73
+2024-03-01,Webcam Full HD,315.94
+2024-03-01,Mouse Sem Fio,677.19
+2024-03-02,Cadeira Gamer,95.33
+2024-03-02,Teclado Mecanico,587.74
+2024-03-02,Mouse Sem Fio,200.71
+2024-03-02,Cadeira Gamer,164.16
+2024-03-03,Teclado Mecanico,139.45
+2024-03-04,Monitor 24pol,500.47
+2024-03-04,Teclado Mecanico,142.94
+2024-03-05,Teclado Mecanico,491.44
+2024-03-05,Cadeira Gamer,667.28
+2024-03-05,Monitor 24pol,95.66
+2024-03-05,Notebook Gamer,951.69
+2024-03-06,Caixa de Som,699.77
+2024-03-06,Caixa de Som,562.41
+2024-03-06,Monitor 24pol,525.99
+2024-03-06,Smartphone X10,936.76
+2024-03-07,SSD 1TB,873.84
+2024-03-07,Cadeira Gamer,654.58
+2024-03-07,Smartphone X10,810.9
+2024-03-07,Notebook Gamer,693.31
+2024-03-08,Notebook Gamer,829.61
+2024-03-08,Notebook Gamer,644.64
+2024-03-08,Fone Bluetooth,829.41
+2024-03-09,Caixa de Som,698.86
+2024-03-09,Smartphone X10,117.63
+2024-03-09,Fone Bluetooth,353.03
+2024-03-09,Smartphone X10,852.63
+2024-03-10,Fone Bluetooth,162.26
+2024-03-10,Smartphone X10,317.76
+2024-03-11,Smartphone X10,647.5
+2024-03-12,SSD 1TB,748.32
+2024-03-13,Webcam Full HD,570.57
+2024-03-14,Webcam Full HD,590.09
+2024-03-15,Notebook Gamer,403.42
+2024-03-15,Fone Bluetooth,787.59
+2024-03-15,Monitor 24pol,373.76
+2024-03-16,Teclado Mecanico,695.85
+2024-03-16,Notebook Gamer,752.91
+2024-03-17,Notebook Gamer,354.05
+2024-03-17,Webcam Full HD,529.99
+2024-03-17,Notebook Gamer,835.13
+2024-03-18,Monitor 24pol,136.72
+2024-03-18,Notebook Gamer,910.11
+2024-03-18,Fone Bluetooth,60.3
+2024-03-19,Monitor 24pol,650.25
+2024-03-19,Fone Bluetooth,476.02
+2024-03-19,Caixa de Som,328.55
+2024-03-20,Monitor 24pol,688.89
+2024-03-21,Teclado Mecanico,136.65
+2024-03-21,Cadeira Gamer,519.7
+2024-03-21,Webcam Full HD,104.68
+2024-03-21,Cadeira Gamer,572.05
+2024-03-22,Fone Bluetooth,893.32
+2024-03-23,Smartphone X10,845.12
+2024-03-23,Webcam Full HD,873.53
+2024-03-23,Caixa de Som,846.56
+2024-03-24,Caixa de Som,897.3
+2024-03-24,SSD 1TB,426.82
+2024-03-25,Teclado Mecanico,271.57
+2024-03-25,Teclado Mecanico,602.24
+2024-03-26,Notebook Gamer,886.34
+2024-03-27,Cadeira Gamer,986.7
+2024-03-28,Monitor 24pol,719.83
+2024-03-28,Mouse Sem Fio,286.29
+2024-03-28,Fone Bluetooth,363.74
+2024-03-28,Mouse Sem Fio,462.73
+2024-03-29,Smartphone X10,495.23
+2024-03-30,Monitor 24pol,161.65
+2024-03-30,SSD 1TB,666.75
+2024-03-31,Fone Bluetooth,604.2
+2024-04-01,Notebook Gamer,551.95
+2024-04-01,Webcam Full HD,128.75
+2024-04-02,Mouse Sem Fio,812.0
+2024-04-03,Teclado Mecanico,91.23
+2024-04-04,Teclado Mecanico,290.34
+2024-04-05,Monitor 24pol,207.9
+2024-04-05,Webcam Full HD,255.97
+2024-04-05,Smartphone X10,329.77
+2024-04-06,Teclado Mecanico,712.08
+2024-04-07,Cadeira Gamer,952.89
+2024-04-07,Webcam Full HD,895.75
+2024-04-07,Caixa de Som,482.87
+2024-04-08,Teclado Mecanico,490.51
+2024-04-08,SSD 1TB,385.68
+2024-04-08,Caixa de Som,604.47
+2024-04-08,Monitor 24pol,123.85
+2024-04-09,Monitor 24pol,986.9
+2024-04-10,Webcam Full HD,823.11
+2024-04-10,Notebook Gamer,344.05
+2024-04-11,Fone Bluetooth,739.43
+2024-04-11,Mouse Sem Fio,632.74
+2024-04-11,Smartphone X10,447.33
+2024-04-11,Fone Bluetooth,936.09
+2024-04-12,Teclado Mecanico,440.69
+2024-04-12,Cadeira Gamer,788.72
+2024-04-13,Notebook Gamer,762.1
+2024-04-13,Teclado Mecanico,423.34
+2024-04-14,Notebook Gamer,84.98
+2024-04-14,Notebook Gamer,177.16
+2024-04-14,Smartphone X10,62.99
+2024-04-15,Notebook Gamer,996.8
+2024-04-15,Teclado Mecanico,577.66
+2024-04-15,Mouse Sem Fio,999.73
+2024-04-16,Teclado Mecanico,947.53
+2024-04-17,Fone Bluetooth,279.03
+2024-04-17,Notebook Gamer,244.79
+2024-04-18,Fone Bluetooth,311.0
+2024-04-19,Notebook Gamer,390.25
+2024-04-19,Notebook Gamer,157.88
+2024-04-19,SSD 1TB,687.99
+2024-04-19,Smartphone X10,544.29
+2024-04-20,Fone Bluetooth,859.57
+2024-04-20,Smartphone X10,574.31
+2024-04-21,Webcam Full HD,610.46
+2024-04-22,Teclado Mecanico,907.99
+2024-04-22,Cadeira Gamer,657.39
+2024-04-22,Teclado Mecanico,814.79
+2024-04-23,Smartphone X10,654.81
+2024-04-23,Mouse Sem Fio,577.07
+2024-04-23,Smartphone X10,136.45
+2024-04-23,Smartphone X10,740.08
+2024-04-24,Mouse Sem Fio,478.36
+2024-04-25,Cadeira Gamer,712.76
+2024-04-25,Caixa de Som,806.65
+2024-04-25,Fone Bluetooth,486.38
+2024-04-26,Caixa de Som,780.47
+2024-04-27,Smartphone X10,651.73
+2024-04-27,Mouse Sem Fio,278.14
+2024-04-27,SSD 1TB,517.99
+2024-04-27,Teclado Mecanico,362.31
+2024-04-28,Cadeira Gamer,712.78
+2024-04-28,Webcam Full HD,605.53
+2024-04-28,Cadeira Gamer,430.29
+2024-04-29,SSD 1TB,901.95
+2024-04-29,Monitor 24pol,500.26
+2024-04-29,SSD 1TB,684.18
+2024-04-29,Webcam Full HD,213.7
+2024-04-30,Fone Bluetooth,830.7
+2024-04-30,Fone Bluetooth,377.83
+2024-05-01,Mouse Sem Fio,571.28
+2024-05-01,Teclado Mecanico,557.7
+2024-05-02,Notebook Gamer,809.44
+2024-05-02,Caixa de Som,646.51
+2024-05-02,Caixa de Som,705.88
+2024-05-02,Smartphone X10,87.35
+2024-05-03,SSD 1TB,874.89
+2024-05-03,Notebook Gamer,130.29
+2024-05-03,Caixa de Som,617.41
+2024-05-04,SSD 1TB,554.7
+2024-05-04,Mouse Sem Fio,734.49
+2024-05-04,Caixa de Som,109.22
+2024-05-04,Cadeira Gamer,190.35
+2024-05-05,Cadeira Gamer,536.09
+2024-05-05,Fone Bluetooth,555.51
+2024-05-05,Cadeira Gamer,151.81
+2024-05-06,Fone Bluetooth,149.63
+2024-05-06,Mouse Sem Fio,427.31
+2024-05-07,Cadeira Gamer,361.12
+2024-05-07,Caixa de Som,250.88
+2024-05-07,Teclado Mecanico,355.98
+2024-05-08,Webcam Full HD,695.15
+2024-05-08,Notebook Gamer,799.71
+2024-05-08,Monitor 24pol,523.52
+2024-05-08,Webcam Full HD,132.57
+2024-05-09,Mouse Sem Fio,607.21
+2024-05-09,Smartphone X10,586.24
+2024-05-09,SSD 1TB,409.83
+2024-05-10,Mouse Sem Fio,904.67
+2024-05-11,Mouse Sem Fio,264.07
+2024-05-11,Teclado Mecanico,397.09
+2024-05-11,Smartphone X10,937.01
+2024-05-11,SSD 1TB,57.16
+2024-05-12,Monitor 24pol,126.22
+2024-05-12,SSD 1TB,548.29
+2024-05-12,Cadeira Gamer,439.88
+2024-05-12,Webcam Full HD,983.26
+2024-05-13,Mouse Sem Fio,971.0
+2024-05-13,Smartphone X10,872.23
+2024-05-13,Monitor 24pol,826.22
+2024-05-14,SSD 1TB,736.75
+2024-05-15,Webcam Full HD,578.92
+2024-05-15,Smartphone X10,593.03
+2024-05-16,Mouse Sem Fio,454.16
+2024-05-16,Teclado Mecanico,357.5
+2024-05-16,Caixa de Som,532.23
+2024-05-17,Notebook Gamer,630.09
+2024-05-18,Monitor 24pol,177.69
+2024-05-18,Fone Bluetooth,110.21
+2024-05-18,Mouse Sem Fio,99.23
+2024-05-18,Teclado Mecanico,369.77
+2024-05-19,Smartphone X10,291.91
+2024-05-19,SSD 1TB,697.43
+2024-05-19,Smartphone X10,772.22
+2024-05-19,Monitor 24pol,615.86
+2024-05-20,Mouse Sem Fio,858.19
+2024-05-20,Cadeira Gamer,758.68
+2024-05-20,Fone Bluetooth,438.09
+2024-05-20,Notebook Gamer,936.29
+2024-05-21,Webcam Full HD,113.17
+2024-05-21,Smartphone X10,754.06
+2024-05-21,Fone Bluetooth,595.75
+2024-05-22,Fone Bluetooth,546.91
+2024-05-22,Teclado Mecanico,681.94
+2024-05-22,Webcam Full HD,823.85
+2024-05-22,SSD 1TB,206.05
+2024-05-23,Webcam Full HD,825.77
+2024-05-23,Caixa de Som,467.18
+2024-05-23,Webcam Full HD,408.1
+2024-05-23,Smartphone X10,489.55
+2024-05-24,Notebook Gamer,466.81
+2024-05-24,Cadeira Gamer,598.61
+2024-05-25,Notebook Gamer,421.91
+2024-05-26,Teclado Mecanico,267.57
+2024-05-26,SSD 1TB,565.71
+2024-05-27,Mouse Sem Fio,646.32
+2024-05-27,Fone Bluetooth,368.16
+2024-05-28,Cadeira Gamer,721.63
+2024-05-28,Monitor 24pol,764.78
+2024-05-28,Monitor 24pol,594.49
+2024-05-28,Notebook Gamer,997.81
+2024-05-29,Cadeira Gamer,591.4
+2024-05-29,Notebook Gamer,774.34
+2024-05-29,Monitor 24pol,882.93
+2024-05-30,Mouse Sem Fio,830.19
+2024-05-31,Monitor 24pol,427.42
+2024-05-31,SSD 1TB,807.43
+2024-05-31,Monitor 24pol,192.42
+2024-06-01,Monitor 24pol,709.25
+2024-06-01,Smartphone X10,565.59
+2024-06-01,Fone Bluetooth,289.21
+2024-06-02,Monitor 24pol,222.52
+2024-06-03,Mouse Sem Fio,452.42
+2024-06-03,SSD 1TB,265.98
+2024-06-04,Caixa de Som,530.59
+2024-06-04,SSD 1TB,630.88
+2024-06-05,SSD 1TB,800.58
+2024-06-05,Monitor 24pol,71.87
+2024-06-05,Monitor 24pol,668.8
+2024-06-06,Caixa de Som,115.48
+2024-06-07,SSD 1TB,915.15
+2024-06-07,Webcam Full HD,166.67
+2024-06-07,Mouse Sem Fio,274.11
+2024-06-08,Monitor 24pol,845.62
+2024-06-08,Mouse Sem Fio,365.54
+2024-06-09,Cadeira Gamer,611.71
+2024-06-09,Fone Bluetooth,429.05
+2024-06-10,Teclado Mecanico,368.44
+2024-06-11,Webcam Full HD,158.55
+2024-06-11,Teclado Mecanico,443.78
+2024-06-11,Caixa de Som,870.34
+2024-06-11,Webcam Full HD,926.81
+2024-06-12,Smartphone X10,607.71
+2024-06-12,Smartphone X10,81.2
+2024-06-12,Notebook Gamer,917.11
+2024-06-13,SSD 1TB,523.45
+2024-06-13,Webcam Full HD,447.98
+2024-06-14,Notebook Gamer,62.44
+2024-06-14,Notebook Gamer,680.36
+2024-06-14,Mouse Sem Fio,219.13
+2024-06-14,Caixa de Som,963.02
+2024-06-15,Monitor 24pol,443.89
+2024-06-16,Notebook Gamer,809.79
+2024-06-16,Cadeira Gamer,455.45
+2024-06-16,SSD 1TB,344.44
+2024-06-16,Notebook Gamer,427.45
+2024-06-17,Notebook Gamer,608.08
+2024-06-17,SSD 1TB,329.34
+2024-06-18,Smartphone X10,468.72
+2024-06-18,Smartphone X10,430.72
+2024-06-18,Mouse Sem Fio,581.66
+2024-06-19,Monitor 24pol,868.7
+2024-06-19,Notebook Gamer,948.81
+2024-06-19,SSD 1TB,404.64
+2024-06-20,Fone Bluetooth,438.3
+2024-06-20,Smartphone X10,74.12
+2024-06-21,Notebook Gamer,530.23
+2024-06-21,SSD 1TB,236.31
+2024-06-21,Cadeira Gamer,291.19
+2024-06-21,Smartphone X10,574.14
+2024-06-22,Mouse Sem Fio,893.09
+2024-06-22,Webcam Full HD,578.89
+2024-06-22,Teclado Mecanico,734.77
+2024-06-22,Fone Bluetooth,815.05
+2024-06-23,SSD 1TB,184.03
+2024-06-23,Monitor 24pol,436.07
+2024-06-23,Monitor 24pol,357.79
+2024-06-23,Teclado Mecanico,132.58
+2024-06-24,Cadeira Gamer,247.49
+2024-06-24,Notebook Gamer,75.21
+2024-06-25,Fone Bluetooth,603.89
+2024-06-26,Teclado Mecanico,610.78
+2024-06-26,Notebook Gamer,410.71
+2024-06-26,Smartphone X10,296.45
+2024-06-26,Smartphone X10,374.73
+2024-06-27,Monitor 24pol,785.14
+2024-06-27,Teclado Mecanico,394.62
+2024-06-27,Teclado Mecanico,868.01
+2024-06-27,Mouse Sem Fio,258.53
+2024-06-28,Mouse Sem Fio,158.53
+2024-06-28,SSD 1TB,587.49
+2024-06-29,Cadeira Gamer,71.35
+2024-06-29,Notebook Gamer,305.24
+2024-06-29,Smartphone X10,564.55
+2024-06-30,Webcam Full HD,294.99
+2024-07-01,Mouse Sem Fio,175.66
+2024-07-01,Monitor 24pol,905.54
+2024-07-02,Teclado Mecanico,918.58
+2024-07-02,Cadeira Gamer,67.47
+2024-07-03,Caixa de Som,597.69
+2024-07-04,Smartphone X10,434.99
+2024-07-04,Notebook Gamer,522.59
+2024-07-05,Cadeira Gamer,180.04
+2024-07-05,Teclado Mecanico,905.02
+2024-07-05,Caixa de Som,880.2
+2024-07-05,Mouse Sem Fio,617.54
+2024-07-06,Webcam Full HD,918.69
+2024-07-06,Teclado Mecanico,447.83
+2024-07-06,Cadeira Gamer,413.98
+2024-07-06,Caixa de Som,542.97
+2024-07-07,Fone Bluetooth,845.23
+2024-07-07,Notebook Gamer,114.84
+2024-07-07,Mouse Sem Fio,782.44
+2024-07-07,Smartphone X10,135.82
+2024-07-08,Monitor 24pol,629.88
+2024-07-08,Notebook Gamer,951.84
+2024-07-08,Cadeira Gamer,426.82
+2024-07-09,Mouse Sem Fio,254.19
+2024-07-09,Mouse Sem Fio,79.62
+2024-07-09,Teclado Mecanico,299.15
+2024-07-09,SSD 1TB,615.32
+2024-07-10,Notebook Gamer,782.37
+2024-07-10,Smartphone X10,151.27
+2024-07-10,Webcam Full HD,121.38
+2024-07-11,Notebook Gamer,520.72
+2024-07-12,Webcam Full HD,809.45
+2024-07-12,Caixa de Som,828.15
+2024-07-12,SSD 1TB,284.08
+2024-07-13,Fone Bluetooth,348.87
+2024-07-13,Mouse Sem Fio,817.06
+2024-07-13,Smartphone X10,963.99
+2024-07-13,Fone Bluetooth,800.51
+2024-07-14,Cadeira Gamer,545.24
+2024-07-15,SSD 1TB,771.08
+2024-07-15,Fone Bluetooth,737.9
+2024-07-15,SSD 1TB,655.37
+2024-07-15,Teclado Mecanico,981.55
+2024-07-16,Webcam Full HD,99.02
+2024-07-16,Caixa de Som,686.42
+2024-07-17,Cadeira Gamer,164.5
+2024-07-17,Notebook Gamer,347.21
+2024-07-17,Caixa de Som,578.02
+2024-07-17,Cadeira Gamer,499.55
+2024-07-18,Webcam Full HD,972.51
+2024-07-18,Fone Bluetooth,947.05
+2024-07-18,SSD 1TB,500.5
+2024-07-19,Monitor 24pol,482.39
+2024-07-19,Cadeira Gamer,546.31
+2024-07-20,Notebook Gamer,582.64
+2024-07-20,SSD 1TB,507.01
+2024-07-20,Fone Bluetooth,890.75
+2024-07-21,SSD 1TB,434.26
+2024-07-21,Caixa de Som,593.81
+2024-07-21,Cadeira Gamer,813.78
+2024-07-22,Notebook Gamer,73.18
+2024-07-22,Smartphone X10,271.31
+2024-07-22,Webcam Full HD,635.07
+2024-07-22,Mouse Sem Fio,891.68
+2024-07-23,Smartphone X10,226.2
+2024-07-23,Cadeira Gamer,414.77
+2024-07-24,Fone Bluetooth,431.83
+2024-07-24,Cadeira Gamer,505.88
+2024-07-24,Monitor 24pol,646.13
+2024-07-24,Notebook Gamer,879.99
+2024-07-25,Webcam Full HD,369.55
+2024-07-25,Caixa de Som,546.39
+2024-07-25,Webcam Full HD,745.66
+2024-07-26,Fone Bluetooth,493.95
+2024-07-27,Teclado Mecanico,456.38
+2024-07-27,Smartphone X10,988.34
+2024-07-27,Smartphone X10,89.99
+2024-07-27,Monitor 24pol,66.98
+2024-07-28,Webcam Full HD,695.66
+2024-07-29,Caixa de Som,983.21
+2024-07-29,Teclado Mecanico,889.99
+2024-07-29,Teclado Mecanico,620.76
+2024-07-29,Mouse Sem Fio,908.54
+2024-07-30,Webcam Full HD,991.61
+2024-07-30,Cadeira Gamer,270.09
+2024-07-31,Caixa de Som,959.41
+2024-07-31,Mouse Sem Fio,94.6
+2024-07-31,Teclado Mecanico,414.89
+2024-07-31,Fone Bluetooth,84.9
+2024-08-01,Mouse Sem Fio,995.16
+2024-08-01,Teclado Mecanico,931.36
+2024-08-01,Mouse Sem Fio,970.65
+2024-08-01,Teclado Mecanico,889.6
+2024-08-02,Caixa de Som,539.49
+2024-08-03,Notebook Gamer,902.56
+2024-08-03,SSD 1TB,490.21
+2024-08-04,SSD 1TB,760.48
+2024-08-05,Webcam Full HD,900.18
+2024-08-06,Smartphone X10,484.56
+2024-08-07,Fone Bluetooth,859.58
+2024-08-07,Webcam Full HD,83.65
+2024-08-07,Fone Bluetooth,362.6
+2024-08-07,Webcam Full HD,935.01
+2024-08-08,Mouse Sem Fio,521.08
+2024-08-08,Smartphone X10,296.77
+2024-08-08,SSD 1TB,737.25
+2024-08-09,Teclado Mecanico,991.9
+2024-08-09,Teclado Mecanico,108.44
+2024-08-10,Fone Bluetooth,833.45
+2024-08-11,SSD 1TB,884.7
+2024-08-11,Smartphone X10,807.55
+2024-08-11,SSD 1TB,675.53
+2024-08-11,Notebook Gamer,858.05
+2024-08-12,Teclado Mecanico,765.08
+2024-08-12,Webcam Full HD,696.13
+2024-08-12,Webcam Full HD,637.68
+2024-08-13,Caixa de Som,834.53
+2024-08-13,Webcam Full HD,172.43
+2024-08-13,Teclado Mecanico,77.78
+2024-08-14,Smartphone X10,532.09
+2024-08-14,Cadeira Gamer,840.53
+2024-08-14,Teclado Mecanico,827.07
+2024-08-15,Smartphone X10,650.22
+2024-08-15,Notebook Gamer,296.81
+2024-08-15,Webcam Full HD,652.31
+2024-08-16,Fone Bluetooth,564.2
+2024-08-16,Mouse Sem Fio,964.84
+2024-08-16,Fone Bluetooth,374.78
+2024-08-16,Cadeira Gamer,650.99
+2024-08-17,Teclado Mecanico,940.37
+2024-08-17,Mouse Sem Fio,703.49
+2024-08-18,Monitor 24pol,782.44
+2024-08-18,Notebook Gamer,723.14
+2024-08-19,Mouse Sem Fio,93.45
+2024-08-19,Notebook Gamer,639.87
+2024-08-20,Monitor 24pol,614.68
+2024-08-20,Fone Bluetooth,414.43
+2024-08-21,Notebook Gamer,357.43
+2024-08-22,Fone Bluetooth,473.61
+2024-08-22,Caixa de Som,309.95
+2024-08-22,Cadeira Gamer,997.27
+2024-08-23,Fone Bluetooth,478.82
+2024-08-24,Cadeira Gamer,784.18
+2024-08-24,Monitor 24pol,268.55
+2024-08-24,Smartphone X10,174.77
+2024-08-25,Teclado Mecanico,966.29
+2024-08-25,Notebook Gamer,914.05
+2024-08-25,SSD 1TB,864.49
+2024-08-26,Fone Bluetooth,738.2
+2024-08-26,Teclado Mecanico,354.71
+2024-08-26,Webcam Full HD,346.35
+2024-08-27,Fone Bluetooth,669.08
+2024-08-27,Notebook Gamer,400.1
+2024-08-28,SSD 1TB,136.61
+2024-08-28,Webcam Full HD,195.98
+2024-08-28,Notebook Gamer,481.01
+2024-08-29,Monitor 24pol,644.91
+2024-08-29,Cadeira Gamer,174.68
+2024-08-30,SSD 1TB,924.81
+2024-08-31,Monitor 24pol,168.93
+2024-08-31,Webcam Full HD,701.29
+2024-08-31,Cadeira Gamer,458.79
+2024-09-01,Webcam Full HD,602.87
+2024-09-01,Mouse Sem Fio,305.54
+2024-09-02,Teclado Mecanico,620.02
+2024-09-02,SSD 1TB,505.94
+2024-09-02,SSD 1TB,118.82
+2024-09-02,Notebook Gamer,422.87
+2024-09-03,Webcam Full HD,87.64
+2024-09-03,Notebook Gamer,506.48
+2024-09-03,Mouse Sem Fio,149.68
+2024-09-03,Webcam Full HD,279.94
+2024-09-04,Mouse Sem Fio,637.25
+2024-09-05,Notebook Gamer,360.14
+2024-09-05,Caixa de Som,541.83
+2024-09-05,SSD 1TB,133.47
+2024-09-05,Smartphone X10,383.1
+2024-09-06,Monitor 24pol,389.91
+2024-09-07,Cadeira Gamer,830.37
+2024-09-07,Mouse Sem Fio,708.53
+2024-09-07,Smartphone X10,240.82
+2024-09-08,Cadeira Gamer,953.97
+2024-09-08,Notebook Gamer,168.01
+2024-09-09,Mouse Sem Fio,635.77
+2024-09-09,Webcam Full HD,632.3
+2024-09-09,Mouse Sem Fio,333.89
+2024-09-10,SSD 1TB,372.48
+2024-09-10,SSD 1TB,824.08
+2024-09-10,Smartphone X10,126.11
+2024-09-10,Monitor 24pol,900.08
+2024-09-11,Mouse Sem Fio,205.8
+2024-09-11,Caixa de Som,466.68
+2024-09-11,Mouse Sem Fio,506.86
+2024-09-11,Caixa de Som,88.72
+2024-09-12,Mouse Sem Fio,667.78
+2024-09-12,Cadeira Gamer,505.31
+2024-09-13,Caixa de Som,496.67
+2024-09-13,Fone Bluetooth,757.07
+2024-09-13,Cadeira Gamer,878.24
+2024-09-14,Cadeira Gamer,91.48
+2024-09-15,Smartphone X10,267.03
+2024-09-15,Mouse Sem Fio,996.52
+2024-09-15,Smartphone X10,976.05
+2024-09-15,Fone Bluetooth,667.81
+2024-09-16,Fone Bluetooth,447.48
+2024-09-16,Fone Bluetooth,259.53
+2024-09-17,Cadeira Gamer,740.81
+2024-09-17,Notebook Gamer,755.57
+2024-09-17,Notebook Gamer,874.86
+2024-09-18,Teclado Mecanico,566.14
+2024-09-18,Monitor 24pol,538.3
+2024-09-18,Monitor 24pol,608.66
+2024-09-18,SSD 1TB,77.92
+2024-09-19,Monitor 24pol,617.84
+2024-09-19,Smartphone X10,803.31
+2024-09-20,Caixa de Som,319.66
+2024-09-20,Fone Bluetooth,391.19
+2024-09-20,Fone Bluetooth,414.65
+2024-09-21,SSD 1TB,746.46
+2024-09-21,Teclado Mecanico,174.99
+2024-09-22,Caixa de Som,517.66
+2024-09-22,Smartphone X10,284.87
+2024-09-22,Monitor 24pol,221.93
+2024-09-22,Cadeira Gamer,861.67
+2024-09-23,SSD 1TB,613.3
+2024-09-23,Cadeira Gamer,205.35
+2024-09-23,Webcam Full HD,421.53
+2024-09-23,Monitor 24pol,970.94
+2024-09-24,Fone Bluetooth,58.58
+2024-09-24,Teclado Mecanico,608.99
+2024-09-25,Cadeira Gamer,543.79
+2024-09-25,SSD 1TB,119.82
+2024-09-25,Monitor 24pol,211.27
+2024-09-25,Caixa de Som,370.15
+2024-09-26,Notebook Gamer,608.49
+2024-09-26,Webcam Full HD,476.96
+2024-09-27,Monitor 24pol,556.84
+2024-09-27,Mouse Sem Fio,388.9
+2024-09-27,Webcam Full HD,625.26
+2024-09-27,Notebook Gamer,410.39
+2024-09-28,Notebook Gamer,720.12
+2024-09-29,Mouse Sem Fio,166.82
+2024-09-29,Monitor 24pol,269.57
+2024-09-29,Smartphone X10,99.11
+2024-09-29,Smartphone X10,658.0
+2024-09-30,Mouse Sem Fio,134.13
+2024-09-30,Teclado Mecanico,148.14
+2024-09-30,Teclado Mecanico,605.44
+2024-10-01,Caixa de Som,966.86
+2024-10-01,Monitor 24pol,54.69
+2024-10-01,Teclado Mecanico,954.22
+2024-10-01,Smartphone X10,657.16
+2024-10-02,Cadeira Gamer,482.0
+2024-10-03,Smartphone X10,182.67
+2024-10-03,Cadeira Gamer,78.47
+2024-10-03,Mouse Sem Fio,342.53
+2024-10-04,Smartphone X10,971.42
+2024-10-04,Caixa de Som,139.21
+2024-10-04,Cadeira Gamer,688.97
+2024-10-04,SSD 1TB,471.56
+2024-10-05,Mouse Sem Fio,292.54
+2024-10-06,Cadeira Gamer,979.7
+2024-10-07,Caixa de Som,636.95
+2024-10-07,Smartphone X10,875.46
+2024-10-07,Smartphone X10,592.08
+2024-10-08,Notebook Gamer,683.62
+2024-10-08,Monitor 24pol,835.5
+2024-10-08,SSD 1TB,620.58
+2024-10-08,Webcam Full HD,943.83
+2024-10-09,Caixa de Som,381.14
+2024-10-10,Smartphone X10,352.21
+2024-10-10,Mouse Sem Fio,873.12
+2024-10-11,Webcam Full HD,135.96
+2024-10-12,Webcam Full HD,433.93
+2024-10-12,Monitor 24pol,360.68
+2024-10-12,Smartphone X10,684.21
+2024-10-13,Smartphone X10,884.0
+2024-10-13,Smartphone X10,351.34
+2024-10-14,Notebook Gamer,164.2
+2024-10-15,Webcam Full HD,648.7
+2024-10-15,Cadeira Gamer,361.96
+2024-10-16,Cadeira Gamer,411.4
+2024-10-16,Teclado Mecanico,571.07
+2024-10-17,Notebook Gamer,568.4
+2024-10-18,Mouse Sem Fio,210.02
+2024-10-18,Caixa de Som,660.45
+2024-10-18,Fone Bluetooth,771.38
+2024-10-19,Fone Bluetooth,565.25
+2024-10-20,Teclado Mecanico,550.29
+2024-10-20,Caixa de Som,283.77
+2024-10-20,Smartphone X10,153.47
+2024-10-20,Mouse Sem Fio,191.54
+2024-10-21,Teclado Mecanico,903.13
+2024-10-21,Smartphone X10,665.1
+2024-10-21,Cadeira Gamer,235.99
+2024-10-21,Mouse Sem Fio,57.18
+2024-10-22,Monitor 24pol,930.68
+2024-10-23,Monitor 24pol,234.83
+2024-10-23,Teclado Mecanico,208.02
+2024-10-23,Mouse Sem Fio,636.48
+2024-10-24,Monitor 24pol,686.59
+2024-10-25,Fone Bluetooth,601.89
+2024-10-26,Monitor 24pol,429.91
+2024-10-26,Smartphone X10,977.89
+2024-10-27,Webcam Full HD,697.06
+2024-10-27,Cadeira Gamer,222.37
+2024-10-28,Cadeira Gamer,330.51
+2024-10-29,Caixa de Som,225.97
+2024-10-30,Monitor 24pol,815.69
+2024-10-30,Monitor 24pol,572.72
+2024-10-30,Monitor 24pol,91.24
+2024-10-30,Mouse Sem Fio,651.49
+2024-10-31,Cadeira Gamer,539.42
+2024-10-31,Mouse Sem Fio,613.86
+2024-10-31,Mouse Sem Fio,804.06
+2024-11-01,Caixa de Som,392.73
+2024-11-01,SSD 1TB,910.6
+2024-11-01,Caixa de Som,781.45
+2024-11-02,Caixa de Som,292.86
+2024-11-03,Monitor 24pol,642.67
+2024-11-03,Fone Bluetooth,140.76
+2024-11-03,SSD 1TB,684.17
+2024-11-03,Smartphone X10,452.55
+2024-11-04,Cadeira Gamer,607.28
+2024-11-05,Notebook Gamer,499.25
+2024-11-05,Fone Bluetooth,558.59
+2024-11-05,Smartphone X10,219.52
+2024-11-06,Fone Bluetooth,626.74
+2024-11-07,Caixa de Som,988.4
+2024-11-07,Webcam Full HD,179.62
+2024-11-07,Webcam Full HD,710.39
+2024-11-07,Webcam Full HD,434.1
+2024-11-08,Cadeira Gamer,707.81
+2024-11-08,Webcam Full HD,991.69
+2024-11-09,Mouse Sem Fio,131.38
+2024-11-09,Caixa de Som,125.45
+2024-11-09,Fone Bluetooth,599.47
+2024-11-09,Monitor 24pol,310.45
+2024-11-10,Monitor 24pol,232.27
+2024-11-11,Notebook Gamer,115.95
+2024-11-11,Mouse Sem Fio,543.11
+2024-11-11,Webcam Full HD,114.23
+2024-11-11,Cadeira Gamer,810.34
+2024-11-12,Teclado Mecanico,613.17
+2024-11-12,SSD 1TB,696.13
+2024-11-12,Mouse Sem Fio,269.29
+2024-11-13,Fone Bluetooth,686.01
+2024-11-13,Mouse Sem Fio,994.43
+2024-11-14,Notebook Gamer,474.03
+2024-11-14,Mouse Sem Fio,995.71
+2024-11-15,Monitor 24pol,211.95
+2024-11-15,Caixa de Som,767.1
+2024-11-15,Mouse Sem Fio,653.21
+2024-11-15,SSD 1TB,963.58
+2024-11-16,Webcam Full HD,768.36
+2024-11-16,Cadeira Gamer,380.19
+2024-11-17,SSD 1TB,429.35
+2024-11-17,Monitor 24pol,194.8
+2024-11-17,Fone Bluetooth,992.86
+2024-11-17,Cadeira Gamer,930.65
+2024-11-18,Notebook Gamer,642.41
+2024-11-18,Webcam Full HD,134.67
+2024-11-18,Teclado Mecanico,767.51
+2024-11-18,Monitor 24pol,171.33
+2024-11-19,Monitor 24pol,133.26
+2024-11-19,Smartphone X10,392.13
+2024-11-19,Monitor 24pol,299.96
+2024-11-19,Mouse Sem Fio,337.97
+2024-11-20,Webcam Full HD,340.25
+2024-11-20,Webcam Full HD,427.13
+2024-11-20,Notebook Gamer,474.84
+2024-11-21,Smartphone X10,796.96
+2024-11-21,Cadeira Gamer,595.86
+2024-11-21,Mouse Sem Fio,588.25
+2024-11-21,Fone Bluetooth,421.49
+2024-11-22,Notebook Gamer,646.55
+2024-11-22,Caixa de Som,690.59
+2024-11-22,Mouse Sem Fio,555.86
+2024-11-22,Smartphone X10,735.35
+2024-11-23,Webcam Full HD,196.1
+2024-11-23,Monitor 24pol,71.75
+2024-11-23,Cadeira Gamer,356.4
+2024-11-24,Smartphone X10,658.92
+2024-11-24,Monitor 24pol,831.36
+2024-11-24,Smartphone X10,175.9
+2024-11-25,Notebook Gamer,626.05
+2024-11-25,Monitor 24pol,182.24
+2024-11-26,Mouse Sem Fio,428.73
+2024-11-26,Monitor 24pol,189.06
+2024-11-26,Fone Bluetooth,399.16
+2024-11-26,Fone Bluetooth,114.76
+2024-11-27,Monitor 24pol,270.92
+2024-11-27,Webcam Full HD,125.97
+2024-11-28,Smartphone X10,791.72
+2024-11-28,Mouse Sem Fio,108.28
+2024-11-28,Smartphone X10,194.42
+2024-11-28,Monitor 24pol,667.69
+2024-11-29,Webcam Full HD,510.37
+2024-11-29,Smartphone X10,766.54
+2024-11-30,SSD 1TB,277.22
+2024-11-30,Webcam Full HD,185.14
+2024-11-30,Cadeira Gamer,165.32
+2024-12-01,Fone Bluetooth,707.55
+2024-12-01,Cadeira Gamer,109.18
+2024-12-02,Monitor 24pol,271.01
+2024-12-02,Cadeira Gamer,259.76
+2024-12-02,SSD 1TB,215.06
+2024-12-02,Notebook Gamer,672.94
+2024-12-03,Smartphone X10,892.27
+2024-12-03,Cadeira Gamer,174.17
+2024-12-04,Fone Bluetooth,549.23
+2024-12-04,Cadeira Gamer,507.55
+2024-12-05,Teclado Mecanico,60.48
+2024-12-05,Mouse Sem Fio,445.35
+2024-12-05,Teclado Mecanico,507.28
+2024-12-06,Mouse Sem Fio,772.28
+2024-12-06,Teclado Mecanico,180.25
+2024-12-07,Teclado Mecanico,842.59
+2024-12-07,Notebook Gamer,647.83
+2024-12-07,Teclado Mecanico,238.91
+2024-12-08,Monitor 24pol,402.84
+2024-12-09,Teclado Mecanico,852.14
+2024-12-10,Monitor 24pol,669.13
+2024-12-10,Teclado Mecanico,871.43
+2024-12-10,Caixa de Som,281.3
+2024-12-11,Webcam Full HD,422.77
+2024-12-11,Monitor 24pol,958.41
+2024-12-11,Mouse Sem Fio,176.49
+2024-12-12,Notebook Gamer,703.73
+2024-12-12,SSD 1TB,465.72
+2024-12-12,Webcam Full HD,291.94
+2024-12-12,Webcam Full HD,848.83
+2024-12-13,Teclado Mecanico,520.68
+2024-12-13,SSD 1TB,833.88
+2024-12-14,Notebook Gamer,750.56
+2024-12-14,Notebook Gamer,192.66
+2024-12-14,Mouse Sem Fio,113.32
+2024-12-14,SSD 1TB,542.49
+2024-12-15,Cadeira Gamer,696.22
+2024-12-16,SSD 1TB,130.55
+2024-12-17,Notebook Gamer,150.1
+2024-12-17,Fone Bluetooth,83.79
+2024-12-17,SSD 1TB,533.15
+2024-12-18,Caixa de Som,678.3
+2024-12-18,Monitor 24pol,225.94
+2024-12-18,Monitor 24pol,215.4
+2024-12-18,Fone Bluetooth,143.48
+2024-12-19,SSD 1TB,69.9
+2024-12-19,Mouse Sem Fio,301.79
+2024-12-20,Webcam Full HD,292.64
+2024-12-20,SSD 1TB,59.91
+2024-12-20,Notebook Gamer,977.19
+2024-12-20,SSD 1TB,683.98
+2024-12-21,Webcam Full HD,504.34
+2024-12-21,Webcam Full HD,901.02
+2024-12-21,Webcam Full HD,356.1
+2024-12-21,Caixa de Som,168.97
+2024-12-22,Mouse Sem Fio,544.73
+2024-12-22,SSD 1TB,511.71
+2024-12-22,Smartphone X10,924.28
+2024-12-23,Caixa de Som,140.26
+2024-12-23,Notebook Gamer,407.19
+2024-12-23,Smartphone X10,618.6
+2024-12-23,SSD 1TB,572.59
+2024-12-24,Webcam Full HD,945.92
+2024-12-24,Smartphone X10,278.66
+2024-12-25,Fone Bluetooth,892.58
+2024-12-26,Fone Bluetooth,295.51
+2024-12-26,Caixa de Som,566.82
+2024-12-26,Teclado Mecanico,885.31
+2024-12-26,Cadeira Gamer,654.27
+2024-12-27,SSD 1TB,579.92
+2024-12-27,Teclado Mecanico,760.78
+2024-12-28,Mouse Sem Fio,940.52
+2024-12-28,Mouse Sem Fio,91.02
+2024-12-28,Webcam Full HD,206.57
+2024-12-29,Teclado Mecanico,739.68
+2024-12-30,Smartphone X10,848.67
+2024-12-30,Fone Bluetooth,746.16
+2024-12-30,Cadeira Gamer,565.13
+2024-12-31,Notebook Gamer,532.94
+2025-01-01,Mouse Sem Fio,704.44
+2025-01-01,Fone Bluetooth,879.66
+2025-01-01,Cadeira Gamer,654.48
+2025-01-02,Caixa de Som,992.22
+2025-01-02,Caixa de Som,740.14
+2025-01-02,Teclado Mecanico,58.87
+2025-01-02,SSD 1TB,284.34
+2025-01-03,Fone Bluetooth,577.33
+2025-01-03,Caixa de Som,746.42
+2025-01-03,Smartphone X10,635.19
+2025-01-03,Webcam Full HD,228.62
+2025-01-04,Webcam Full HD,576.52
+2025-01-05,Caixa de Som,847.97
+2025-01-05,Caixa de Som,841.05
+2025-01-06,Smartphone X10,694.46
+2025-01-06,Webcam Full HD,770.74
+2025-01-07,SSD 1TB,661.2
+2025-01-07,Mouse Sem Fio,416.11
+2025-01-07,Fone Bluetooth,526.95
+2025-01-07,Cadeira Gamer,168.48
+2025-01-08,SSD 1TB,613.39
+2025-01-08,Mouse Sem Fio,421.95
+2025-01-09,Mouse Sem Fio,710.84
+2025-01-10,Caixa de Som,638.61
+2025-01-11,Webcam Full HD,880.55
+2025-01-11,Monitor 24pol,534.6
+2025-01-11,Notebook Gamer,737.23
+2025-01-11,Cadeira Gamer,148.93
+2025-01-12,Cadeira Gamer,582.63
+2025-01-12,Monitor 24pol,623.31
+2025-01-13,Smartphone X10,306.33
+2025-01-13,Fone Bluetooth,833.8
+2025-01-14,Fone Bluetooth,105.62
+2025-01-15,Caixa de Som,722.3
+2025-01-16,Monitor 24pol,166.26
+2025-01-16,Fone Bluetooth,748.73
+2025-01-16,Monitor 24pol,274.06
+2025-01-17,Monitor 24pol,936.46
+2025-01-17,Notebook Gamer,660.44
+2025-01-17,Webcam Full HD,450.19
+2025-01-18,Monitor 24pol,952.8
+2025-01-18,Mouse Sem Fio,242.79
+2025-01-18,Cadeira Gamer,587.27
+2025-01-18,Webcam Full HD,980.66
+2025-01-19,Mouse Sem Fio,333.79
+2025-01-19,Notebook Gamer,542.17
+2025-01-19,Mouse Sem Fio,943.65
+2025-01-20,Caixa de Som,849.84
+2025-01-20,Fone Bluetooth,879.09
+2025-01-21,Monitor 24pol,812.51
+2025-01-22,Teclado Mecanico,176.81
+2025-01-22,Monitor 24pol,126.57
+2025-01-23,Cadeira Gamer,465.01
+2025-01-23,Smartphone X10,743.03
+2025-01-23,Fone Bluetooth,777.24
+2025-01-24,Webcam Full HD,674.11
+2025-01-24,Monitor 24pol,958.78
+2025-01-25,SSD 1TB,318.08
+2025-01-25,Caixa de Som,298.62
+2025-01-26,SSD 1TB,771.43
+2025-01-26,Caixa de Som,477.25
+2025-01-26,Cadeira Gamer,308.35
+2025-01-27,Mouse Sem Fio,112.1
+2025-01-28,Monitor 24pol,81.93
+2025-01-29,Smartphone X10,555.8
+2025-01-29,Caixa de Som,440.54
+2025-01-29,Webcam Full HD,379.98
+2025-01-29,Teclado Mecanico,904.84
+2025-01-30,SSD 1TB,171.59
+2025-01-30,Monitor 24pol,888.03
+2025-01-31,Caixa de Som,836.47
+2025-02-01,Webcam Full HD,293.7
+2025-02-01,Teclado Mecanico,671.47
+2025-02-01,Caixa de Som,238.19
+2025-02-01,Teclado Mecanico,587.06
+2025-02-02,Teclado Mecanico,158.39
+2025-02-02,Webcam Full HD,382.03
+2025-02-02,Fone Bluetooth,628.1
+2025-02-03,Teclado Mecanico,447.09
+2025-02-03,Monitor 24pol,134.4
+2025-02-04,Cadeira Gamer,547.22
+2025-02-04,Notebook Gamer,159.03
+2025-02-05,Caixa de Som,802.11
+2025-02-05,Webcam Full HD,571.4
+2025-02-06,Mouse Sem Fio,854.57
+2025-02-06,Mouse Sem Fio,457.2
+2025-02-07,Smartphone X10,680.98
+2025-02-08,Smartphone X10,142.68
+2025-02-09,SSD 1TB,979.16
+2025-02-09,Mouse Sem Fio,388.17
+2025-02-09,Cadeira Gamer,156.34
+2025-02-09,Fone Bluetooth,797.62
+2025-02-10,Notebook Gamer,206.47
+2025-02-10,Cadeira Gamer,363.7
+2025-02-10,Teclado Mecanico,768.91
+2025-02-11,SSD 1TB,885.6
+2025-02-11,SSD 1TB,883.94
+2025-02-12,Caixa de Som,139.44
+2025-02-12,Caixa de Som,376.48
+2025-02-12,Webcam Full HD,580.08
+2025-02-12,SSD 1TB,574.89
+2025-02-13,Monitor 24pol,831.0
+2025-02-13,Fone Bluetooth,411.4
+2025-02-13,Notebook Gamer,150.2
+2025-02-13,Caixa de Som,673.94
+2025-02-14,SSD 1TB,388.84
+2025-02-14,Fone Bluetooth,139.33
+2025-02-14,Teclado Mecanico,227.39
+2025-02-15,Monitor 24pol,312.62
+2025-02-16,Cadeira Gamer,200.06
+2025-02-16,Webcam Full HD,711.1
+2025-02-16,SSD 1TB,803.6
+2025-02-16,Smartphone X10,350.92
+2025-02-17,Fone Bluetooth,531.7
+2025-02-17,Smartphone X10,618.21
+2025-02-17,SSD 1TB,81.71
+2025-02-18,Teclado Mecanico,969.37
+2025-02-18,Teclado Mecanico,864.03
+2025-02-18,Monitor 24pol,161.76
+2025-02-18,Mouse Sem Fio,752.74
+2025-02-19,Teclado Mecanico,207.66
+2025-02-19,Notebook Gamer,684.52
+2025-02-19,Cadeira Gamer,652.94
+2025-02-20,Caixa de Som,173.34
+2025-02-20,Cadeira Gamer,702.52
+2025-02-21,Notebook Gamer,831.81
+2025-02-21,Monitor 24pol,249.27
+2025-02-21,Webcam Full HD,410.08
+2025-02-22,Webcam Full HD,563.75
+2025-02-22,Monitor 24pol,724.73
+2025-02-22,Mouse Sem Fio,348.63
+2025-02-23,Teclado Mecanico,885.83
+2025-02-23,Smartphone X10,291.61
+2025-02-23,Webcam Full HD,828.29
+2025-02-24,Teclado Mecanico,132.82
+2025-02-24,Caixa de Som,157.3
+2025-02-25,Teclado Mecanico,449.11
+2025-02-26,Webcam Full HD,477.83
+2025-02-26,Fone Bluetooth,761.39
+2025-02-27,Cadeira Gamer,639.88
+2025-02-28,Notebook Gamer,815.89
+2025-02-28,Teclado Mecanico,851.55
+2025-03-01,Fone Bluetooth,752.33
+2025-03-01,Notebook Gamer,151.03
+2025-03-01,Monitor 24pol,349.17
+2025-03-02,Cadeira Gamer,265.82
+2025-03-02,Mouse Sem Fio,845.19
+2025-03-02,Webcam Full HD,315.31
+2025-03-02,Monitor 24pol,660.74
+2025-03-03,Teclado Mecanico,941.39
+2025-03-03,Mouse Sem Fio,670.5
+2025-03-03,Caixa de Som,81.53
+2025-03-03,Webcam Full HD,338.75
+2025-03-04,Notebook Gamer,106.14
+2025-03-04,Cadeira Gamer,903.91
+2025-03-04,Webcam Full HD,668.23
+2025-03-04,Fone Bluetooth,880.52
+2025-03-05,Cadeira Gamer,410.53
+2025-03-05,Smartphone X10,265.39
+2025-03-05,SSD 1TB,412.53
+2025-03-06,Fone Bluetooth,155.18
+2025-03-06,Fone Bluetooth,977.96
+2025-03-07,SSD 1TB,722.3
+2025-03-07,SSD 1TB,171.08
+2025-03-07,Webcam Full HD,967.93
+2025-03-07,Notebook Gamer,75.82
+2025-03-08,Fone Bluetooth,766.26
+2025-03-08,Fone Bluetooth,814.66
+2025-03-09,Cadeira Gamer,317.45
+2025-03-09,Webcam Full HD,879.12
+2025-03-09,Cadeira Gamer,156.95
+2025-03-09,Webcam Full HD,718.5
+2025-03-10,Monitor 24pol,141.71
+2025-03-11,Webcam Full HD,495.33
+2025-03-11,Notebook Gamer,336.2
+2025-03-12,Webcam Full HD,95.74
+2025-03-12,Fone Bluetooth,756.03
+2025-03-12,Teclado Mecanico,334.92
+2025-03-13,SSD 1TB,897.69
+2025-03-13,Smartphone X10,226.06
+2025-03-13,Webcam Full HD,125.02
+2025-03-13,Mouse Sem Fio,277.53
+2025-03-14,Fone Bluetooth,304.39
+2025-03-15,Smartphone X10,545.37
+2025-03-15,Teclado Mecanico,110.46
+2025-03-16,Teclado Mecanico,139.16
+2025-03-16,Fone Bluetooth,914.15
+2025-03-16,Notebook Gamer,685.74
+2025-03-16,Teclado Mecanico,837.82
+2025-03-17,SSD 1TB,621.83
+2025-03-17,Cadeira Gamer,785.19
+2025-03-17,Notebook Gamer,351.1
+2025-03-17,SSD 1TB,462.87
+2025-03-18,Monitor 24pol,626.74
+2025-03-18,Mouse Sem Fio,649.74
+2025-03-19,Webcam Full HD,536.75
+2025-03-19,Fone Bluetooth,149.01
+2025-03-19,Monitor 24pol,415.29
+2025-03-19,Cadeira Gamer,513.28
+2025-03-20,Smartphone X10,620.62
+2025-03-20,SSD 1TB,756.41
+2025-03-21,SSD 1TB,652.4
+2025-03-22,Webcam Full HD,87.78
+2025-03-22,Mouse Sem Fio,52.77
+2025-03-23,SSD 1TB,496.16
+2025-03-23,Caixa de Som,276.91
+2025-03-24,Notebook Gamer,641.39
+2025-03-25,Fone Bluetooth,246.64
+2025-03-25,Monitor 24pol,540.74
+2025-03-26,Notebook Gamer,258.12
+2025-03-26,Notebook Gamer,84.89
+2025-03-27,Notebook Gamer,466.61
+2025-03-27,Caixa de Som,257.58
+2025-03-27,Cadeira Gamer,426.96
+2025-03-27,Teclado Mecanico,92.17
+2025-03-28,Webcam Full HD,825.85
+2025-03-29,Webcam Full HD,827.3
+2025-03-30,Fone Bluetooth,885.87
+2025-03-31,Cadeira Gamer,932.96
+2025-03-31,Fone Bluetooth,206.94
+2025-03-31,Webcam Full HD,478.07
+2025-04-01,SSD 1TB,331.89
+2025-04-01,Teclado Mecanico,732.51
+2025-04-01,Fone Bluetooth,295.26
+2025-04-01,SSD 1TB,690.88
+2025-04-02,Caixa de Som,654.58
+2025-04-02,Teclado Mecanico,98.58
+2025-04-02,SSD 1TB,294.73
+2025-04-02,Webcam Full HD,106.55
+2025-04-03,Monitor 24pol,158.76
+2025-04-03,Smartphone X10,414.65
+2025-04-03,Smartphone X10,483.42
+2025-04-04,Teclado Mecanico,616.51
+2025-04-04,Fone Bluetooth,572.1
+2025-04-05,Notebook Gamer,434.03
+2025-04-06,Cadeira Gamer,694.74
+2025-04-06,Smartphone X10,393.82
+2025-04-06,Webcam Full HD,685.14
+2025-04-07,Caixa de Som,917.62
+2025-04-07,Smartphone X10,631.94
+2025-04-07,Fone Bluetooth,880.01
+2025-04-08,Mouse Sem Fio,837.57
+2025-04-08,Teclado Mecanico,991.7
+2025-04-08,Smartphone X10,829.01
+2025-04-08,Mouse Sem Fio,710.14
+2025-04-09,Caixa de Som,493.28
+2025-04-09,Fone Bluetooth,914.63
+2025-04-09,Notebook Gamer,817.62
+2025-04-09,Cadeira Gamer,255.25
+2025-04-10,Mouse Sem Fio,565.41
+2025-04-10,Teclado Mecanico,123.73
+2025-04-10,Webcam Full HD,859.25
+2025-04-10,Mouse Sem Fio,433.7
+2025-04-11,Caixa de Som,415.03
+2025-04-11,Smartphone X10,477.62
+2025-04-12,Webcam Full HD,401.55
+2025-04-12,Cadeira Gamer,76.05
+2025-04-12,SSD 1TB,423.33
+2025-04-12,Caixa de Som,549.52
+2025-04-13,SSD 1TB,663.45
+2025-04-13,Teclado Mecanico,92.54
+2025-04-14,Notebook Gamer,949.31
+2025-04-15,Fone Bluetooth,439.15
+2025-04-15,Smartphone X10,118.13
+2025-04-15,Caixa de Som,373.57
+2025-04-16,Notebook Gamer,693.26
+2025-04-17,SSD 1TB,396.36
+2025-04-18,SSD 1TB,208.99
+2025-04-18,Mouse Sem Fio,973.42
+2025-04-18,Notebook Gamer,267.06
+2025-04-18,Monitor 24pol,978.58
+2025-04-19,Monitor 24pol,929.36
+2025-04-19,Caixa de Som,443.44
+2025-04-19,Mouse Sem Fio,425.66
+2025-04-20,Teclado Mecanico,905.08
+2025-04-20,Caixa de Som,160.33
+2025-04-21,Fone Bluetooth,622.8
+2025-04-21,Teclado Mecanico,893.98
+2025-04-22,Monitor 24pol,564.34
+2025-04-22,Notebook Gamer,196.44
+2025-04-22,Webcam Full HD,416.24
+2025-04-22,Notebook Gamer,373.37
+2025-04-23,Smartphone X10,209.92
+2025-04-24,Cadeira Gamer,468.42
+2025-04-25,Smartphone X10,218.31
+2025-04-25,Fone Bluetooth,532.07
+2025-04-26,Teclado Mecanico,379.91
+2025-04-26,Cadeira Gamer,601.44
+2025-04-26,Monitor 24pol,182.24
+2025-04-27,Smartphone X10,793.27
+2025-04-27,Monitor 24pol,747.85
+2025-04-27,Fone Bluetooth,335.46
+2025-04-28,Webcam Full HD,639.63
+2025-04-28,SSD 1TB,241.25
+2025-04-29,SSD 1TB,87.49
+2025-04-30,Teclado Mecanico,565.87
+2025-05-01,Teclado Mecanico,556.72
+2025-05-01,Smartphone X10,876.47
+2025-05-01,Mouse Sem Fio,174.12
+2025-05-02,Cadeira Gamer,696.72
+2025-05-02,Teclado Mecanico,493.44
+2025-05-02,Notebook Gamer,82.74
+2025-05-03,Notebook Gamer,489.54
+2025-05-03,Fone Bluetooth,981.94
+2025-05-04,Monitor 24pol,516.85
+2025-05-04,Mouse Sem Fio,546.32
+2025-05-04,Cadeira Gamer,584.58
+2025-05-04,Caixa de Som,469.16
+2025-05-05,Fone Bluetooth,899.73
+2025-05-05,Smartphone X10,483.18
+2025-05-05,Webcam Full HD,739.43
+2025-05-06,Fone Bluetooth,240.45
+2025-05-06,Monitor 24pol,153.8
+2025-05-06,Cadeira Gamer,861.26
+2025-05-06,Fone Bluetooth,467.19
+2025-05-07,Notebook Gamer,898.44
+2025-05-08,Mouse Sem Fio,534.91
+2025-05-08,Fone Bluetooth,645.26
+2025-05-08,Teclado Mecanico,930.06
+2025-05-09,Smartphone X10,707.91
+2025-05-09,Mouse Sem Fio,177.71
+2025-05-09,Mouse Sem Fio,334.43
+2025-05-09,Fone Bluetooth,390.78
+2025-05-10,Webcam Full HD,746.4
+2025-05-10,SSD 1TB,552.15
+2025-05-11,Fone Bluetooth,994.92
+2025-05-11,Fone Bluetooth,240.62
+2025-05-12,Cadeira Gamer,374.69
+2025-05-12,Cadeira Gamer,651.26
+2025-05-12,Fone Bluetooth,115.58
+2025-05-12,Notebook Gamer,55.38
+2025-05-13,Teclado Mecanico,715.03
+2025-05-13,Webcam Full HD,149.18
+2025-05-13,Notebook Gamer,429.15
+2025-05-13,Monitor 24pol,736.99
+2025-05-14,Monitor 24pol,340.83
+2025-05-14,Mouse Sem Fio,571.67
+2025-05-15,Smartphone X10,546.45
+2025-05-15,Fone Bluetooth,334.59
+2025-05-16,Caixa de Som,724.6
+2025-05-16,Smartphone X10,187.94
+2025-05-16,Cadeira Gamer,504.35
+2025-05-16,Notebook Gamer,280.12
+2025-05-17,Smartphone X10,327.89
+2025-05-17,Cadeira Gamer,194.71
+2025-05-17,Fone Bluetooth,302.86
+2025-05-17,SSD 1TB,70.93
+2025-05-18,Teclado Mecanico,571.53
+2025-05-18,Cadeira Gamer,258.31
+2025-05-18,Notebook Gamer,81.99
+2025-05-19,Teclado Mecanico,771.63
+2025-05-19,Fone Bluetooth,228.45
+2025-05-19,Webcam Full HD,733.8
+2025-05-20,SSD 1TB,490.01
+2025-05-20,Monitor 24pol,549.96
+2025-05-20,Caixa de Som,576.92
+2025-05-20,Caixa de Som,655.24
+2025-05-21,Monitor 24pol,813.76
+2025-05-21,Teclado Mecanico,574.88
+2025-05-22,Monitor 24pol,307.84
+2025-05-22,Cadeira Gamer,521.86
+2025-05-22,SSD 1TB,320.06
+2025-05-23,SSD 1TB,735.64
+2025-05-23,Smartphone X10,307.97
+2025-05-24,Webcam Full HD,50.13
+2025-05-25,Caixa de Som,312.36
+2025-05-25,Smartphone X10,721.63
+2025-05-26,Smartphone X10,284.48
+2025-05-26,SSD 1TB,53.63
+2025-05-26,SSD 1TB,753.86
+2025-05-27,Webcam Full HD,392.22
+2025-05-28,Webcam Full HD,799.49
+2025-05-28,Smartphone X10,897.28
+2025-05-28,Monitor 24pol,462.13
+2025-05-29,Mouse Sem Fio,408.45
+2025-05-30,Fone Bluetooth,90.18
+2025-05-30,Teclado Mecanico,586.4
+2025-05-30,Notebook Gamer,933.66
+2025-05-30,Caixa de Som,852.04
+2025-05-31,Caixa de Som,727.39
+2025-05-31,Cadeira Gamer,683.07
+2025-05-31,Teclado Mecanico,967.75
+2025-06-01,Webcam Full HD,661.94
+2025-06-01,Webcam Full HD,95.78
+2025-06-01,Notebook Gamer,150.1
+2025-06-01,Monitor 24pol,792.73
+2025-06-02,Mouse Sem Fio,958.96
+2025-06-03,Webcam Full HD,401.32
+2025-06-03,Fone Bluetooth,99.74
+2025-06-03,Smartphone X10,779.19
+2025-06-03,Fone Bluetooth,445.68
+2025-06-04,Monitor 24pol,857.83
+2025-06-05,Webcam Full HD,886.15
+2025-06-05,Webcam Full HD,254.95
+2025-06-05,Mouse Sem Fio,693.92
+2025-06-05,Mouse Sem Fio,627.36
+2025-06-06,Webcam Full HD,934.27
+2025-06-06,SSD 1TB,169.44
+2025-06-07,SSD 1TB,131.07
+2025-06-07,Teclado Mecanico,600.22
+2025-06-07,Mouse Sem Fio,494.75
+2025-06-08,Fone Bluetooth,155.94
+2025-06-08,Webcam Full HD,540.07
+2025-06-08,Notebook Gamer,304.21
+2025-06-09,Caixa de Som,63.96
+2025-06-10,Mouse Sem Fio,370.48
+2025-06-11,Notebook Gamer,951.4
+2025-06-11,Monitor 24pol,79.85
+2025-06-12,Mouse Sem Fio,303.34
+2025-06-12,Notebook Gamer,738.61
+2025-06-12,Mouse Sem Fio,883.76
+2025-06-13,Caixa de Som,774.19
+2025-06-13,Mouse Sem Fio,482.17
+2025-06-14,Mouse Sem Fio,164.2
+2025-06-14,Caixa de Som,816.8
+2025-06-14,Notebook Gamer,66.1
+2025-06-14,SSD 1TB,781.65
+2025-06-15,Cadeira Gamer,374.71
+2025-06-15,Teclado Mecanico,752.08
+2025-06-16,Monitor 24pol,664.14
+2025-06-16,Webcam Full HD,975.48
+2025-06-16,Teclado Mecanico,854.71
+2025-06-17,SSD 1TB,794.04
+2025-06-18,SSD 1TB,485.1
+2025-06-19,Monitor 24pol,112.41
+2025-06-19,SSD 1TB,266.82
+2025-06-20,Cadeira Gamer,603.1
+2025-06-20,Smartphone X10,688.06
+2025-06-21,Webcam Full HD,991.76
+2025-06-21,Cadeira Gamer,567.26
+2025-06-21,Teclado Mecanico,964.63
+2025-06-21,SSD 1TB,121.82
+2025-06-22,Notebook Gamer,264.11
+2025-06-23,Cadeira Gamer,854.83
+2025-06-23,Caixa de Som,349.39
+2025-06-23,Webcam Full HD,312.43
+2025-06-23,Caixa de Som,982.57
+2025-06-24,Notebook Gamer,561.87
+2025-06-24,Notebook Gamer,738.73
+2025-06-24,SSD 1TB,950.03
+2025-06-24,Monitor 24pol,370.47
+2025-06-25,Webcam Full HD,189.94
+2025-06-25,Smartphone X10,57.45
+2025-06-25,Caixa de Som,649.38
+2025-06-26,SSD 1TB,960.04
+2025-06-26,Mouse Sem Fio,553.18
+2025-06-26,Notebook Gamer,279.8
+2025-06-27,Caixa de Som,695.64
+2025-06-28,Mouse Sem Fio,310.97
+2025-06-29,Caixa de Som,485.67
+2025-06-29,Smartphone X10,221.29
+2025-06-30,SSD 1TB,995.23
+2025-06-30,Notebook Gamer,550.87
+2025-06-30,Mouse Sem Fio,180.15
+2025-07-01,Webcam Full HD,995.08
+2025-07-01,Monitor 24pol,726.14
+2025-07-01,Mouse Sem Fio,953.86
+2025-07-02,Teclado Mecanico,613.88
+2025-07-02,Webcam Full HD,465.15
+2025-07-03,Mouse Sem Fio,982.12
+2025-07-03,Mouse Sem Fio,230.6
+2025-07-03,Smartphone X10,802.97
+2025-07-04,Smartphone X10,955.25
+2025-07-04,Notebook Gamer,968.7
+2025-07-04,Teclado Mecanico,423.15
+2025-07-05,SSD 1TB,284.97
+2025-07-05,Monitor 24pol,658.58
+2025-07-06,Notebook Gamer,775.4
+2025-07-06,Monitor 24pol,862.45
+2025-07-06,SSD 1TB,622.91
+2025-07-07,Caixa de Som,795.2
+2025-07-08,Caixa de Som,140.63
+2025-07-08,SSD 1TB,742.42
+2025-07-08,Teclado Mecanico,855.64
+2025-07-08,Caixa de Som,355.59
+2025-07-09,Webcam Full HD,432.63
+2025-07-10,Caixa de Som,427.94
+2025-07-10,Monitor 24pol,923.55
+2025-07-10,Webcam Full HD,993.59
+2025-07-10,Mouse Sem Fio,92.67
+2025-07-11,Cadeira Gamer,403.14
+2025-07-12,Monitor 24pol,953.38
+2025-07-12,Teclado Mecanico,598.27
+2025-07-12,Fone Bluetooth,389.27
+2025-07-12,Fone Bluetooth,798.17
+2025-07-13,Monitor 24pol,975.65
+2025-07-13,Smartphone X10,883.49
+2025-07-13,Teclado Mecanico,907.12
+2025-07-13,Monitor 24pol,854.91
+2025-07-14,Caixa de Som,267.26
+2025-07-14,Webcam Full HD,958.5
+2025-07-14,Webcam Full HD,190.77
+2025-07-15,Webcam Full HD,601.08
+2025-07-15,Monitor 24pol,540.86
+2025-07-15,Teclado Mecanico,770.84
+2025-07-15,SSD 1TB,318.37
+2025-07-16,Cadeira Gamer,897.93
+2025-07-16,Cadeira Gamer,448.48
+2025-07-16,Cadeira Gamer,791.35
+2025-07-16,Caixa de Som,502.52
+2025-07-17,SSD 1TB,862.28
+2025-07-17,Smartphone X10,226.83
+2025-07-17,Monitor 24pol,364.99
+2025-07-18,Webcam Full HD,531.57
+2025-07-18,Monitor 24pol,438.94
+2025-07-18,Caixa de Som,820.33
+2025-07-18,Fone Bluetooth,844.03
+2025-07-19,Monitor 24pol,708.94
+2025-07-20,SSD 1TB,539.88
+2025-07-20,Caixa de Som,490.13
+2025-07-20,Monitor 24pol,93.13
+2025-07-20,Fone Bluetooth,325.53
+2025-07-21,Teclado Mecanico,422.23
+2025-07-22,Webcam Full HD,50.01
+2025-07-23,Mouse Sem Fio,394.07
+2025-07-24,Caixa de Som,240.53
+2025-07-25,Mouse Sem Fio,268.9
+2025-07-25,Teclado Mecanico,51.4
+2025-07-25,Monitor 24pol,742.88
+2025-07-26,Mouse Sem Fio,856.0
+2025-07-26,Fone Bluetooth,451.5
+2025-07-26,Monitor 24pol,337.78
+2025-07-26,Webcam Full HD,359.03
+2025-07-27,Fone Bluetooth,222.53
+2025-07-28,Mouse Sem Fio,985.62
+2025-07-28,Monitor 24pol,766.54
+2025-07-29,Mouse Sem Fio,611.11
+2025-07-30,Cadeira Gamer,567.27
+2025-07-31,Webcam Full HD,647.01
+2025-07-31,Smartphone X10,305.4
+2025-08-01,Webcam Full HD,621.48
+2025-08-01,Notebook Gamer,331.73
+2025-08-02,Teclado Mecanico,582.09
+2025-08-03,Notebook Gamer,723.07
+2025-08-04,Monitor 24pol,476.37
+2025-08-04,Notebook Gamer,201.07
+2025-08-04,Webcam Full HD,221.19
+2025-08-05,Mouse Sem Fio,168.87
+2025-08-05,Notebook Gamer,857.95
+2025-08-05,Cadeira Gamer,377.37
+2025-08-06,Webcam Full HD,378.07
+2025-08-06,Webcam Full HD,368.83
+2025-08-07,Notebook Gamer,521.45
+2025-08-07,Notebook Gamer,949.74
+2025-08-07,Teclado Mecanico,740.7
+2025-08-07,Fone Bluetooth,583.97
+2025-08-08,Caixa de Som,415.14
+2025-08-08,Monitor 24pol,73.93
+2025-08-08,Monitor 24pol,847.05
+2025-08-09,Caixa de Som,273.22
+2025-08-09,Notebook Gamer,719.63
+2025-08-09,Smartphone X10,826.27
+2025-08-09,Cadeira Gamer,569.11
+2025-08-10,SSD 1TB,99.09
+2025-08-11,Teclado Mecanico,732.53
+2025-08-12,Fone Bluetooth,265.39
+2025-08-12,SSD 1TB,954.84
+2025-08-13,Monitor 24pol,350.72
+2025-08-13,Caixa de Som,693.29
+2025-08-13,Webcam Full HD,643.78
+2025-08-14,Fone Bluetooth,806.85
+2025-08-14,Webcam Full HD,287.94
+2025-08-15,Cadeira Gamer,910.78
+2025-08-15,Fone Bluetooth,61.55
+2025-08-15,Smartphone X10,690.32
+2025-08-15,Cadeira Gamer,99.24
+2025-08-16,Teclado Mecanico,341.44
+2025-08-17,Mouse Sem Fio,884.09
+2025-08-17,Notebook Gamer,625.23
+2025-08-17,Notebook Gamer,459.01
+2025-08-18,Webcam Full HD,245.13
+2025-08-18,Fone Bluetooth,412.37
+2025-08-18,Notebook Gamer,693.66
+2025-08-18,Smartphone X10,118.51
+2025-08-19,Monitor 24pol,687.91
+2025-08-20,Cadeira Gamer,796.01
+2025-08-20,Cadeira Gamer,621.05
+2025-08-20,Fone Bluetooth,990.84
+2025-08-21,Smartphone X10,60.91
+2025-08-21,Caixa de Som,477.61
+2025-08-21,Webcam Full HD,978.25
+2025-08-21,Webcam Full HD,147.97
+2025-08-22,Teclado Mecanico,750.99
+2025-08-22,Webcam Full HD,719.33
+2025-08-23,Notebook Gamer,379.2
+2025-08-24,Smartphone X10,673.92
+2025-08-24,Caixa de Som,323.09
+2025-08-24,Cadeira Gamer,508.89
+2025-08-24,Fone Bluetooth,305.11
+2025-08-25,Caixa de Som,123.13
+2025-08-25,Cadeira Gamer,121.8
+2025-08-26,Monitor 24pol,137.46
+2025-08-26,Webcam Full HD,619.09
+2025-08-27,Fone Bluetooth,718.6
+2025-08-27,Smartphone X10,404.6
+2025-08-27,Teclado Mecanico,585.48
+2025-08-27,Smartphone X10,478.15
+2025-08-28,Mouse Sem Fio,872.79
+2025-08-28,Webcam Full HD,949.4
+2025-08-28,Monitor 24pol,150.61
+2025-08-28,Smartphone X10,197.09
+2025-08-29,Teclado Mecanico,716.08
+2025-08-29,Mouse Sem Fio,242.5
+2025-08-29,Fone Bluetooth,608.21
+2025-08-30,Notebook Gamer,64.63
+2025-08-31,Cadeira Gamer,942.67
+2025-08-31,Notebook Gamer,259.46
+2025-08-31,Webcam Full HD,739.44
+2025-08-31,Monitor 24pol,636.39
+2025-09-01,Mouse Sem Fio,57.9
+2025-09-01,Mouse Sem Fio,461.9
+2025-09-01,Notebook Gamer,137.99
+2025-09-01,Caixa de Som,760.97
+2025-09-02,Webcam Full HD,466.47
+2025-09-02,Monitor 24pol,996.45
+2025-09-02,Webcam Full HD,267.71
+2025-09-03,Webcam Full HD,243.82
+2025-09-03,Caixa de Som,671.29
+2025-09-03,Webcam Full HD,715.82
+2025-09-04,Cadeira Gamer,97.52
+2025-09-05,Notebook Gamer,109.4
+2025-09-05,Webcam Full HD,485.99
+2025-09-05,Teclado Mecanico,746.1
+2025-09-05,Smartphone X10,626.4
+2025-09-06,Smartphone X10,890.72
+2025-09-06,Cadeira Gamer,414.12
+2025-09-06,Caixa de Som,518.83
+2025-09-07,SSD 1TB,537.93
+2025-09-07,Fone Bluetooth,290.69
+2025-09-07,Caixa de Som,988.28
+2025-09-08,Webcam Full HD,871.93
+2025-09-08,Notebook Gamer,366.93
+2025-09-08,Fone Bluetooth,245.91
+2025-09-08,Caixa de Som,809.73
+2025-09-09,Mouse Sem Fio,866.83
+2025-09-10,SSD 1TB,440.77
+2025-09-10,Teclado Mecanico,880.04
+2025-09-11,Mouse Sem Fio,470.42
+2025-09-11,Caixa de Som,666.86
+2025-09-11,SSD 1TB,939.47
+2025-09-12,Smartphone X10,70.82
+2025-09-12,Smartphone X10,335.99
+2025-09-12,Mouse Sem Fio,527.5
+2025-09-12,Caixa de Som,103.37
+2025-09-13,SSD 1TB,249.53
+2025-09-13,Monitor 24pol,316.99
+2025-09-14,Webcam Full HD,202.44
+2025-09-14,Mouse Sem Fio,297.22
+2025-09-14,Smartphone X10,201.52
+2025-09-15,Notebook Gamer,226.36
+2025-09-16,Smartphone X10,887.61
+2025-09-17,Monitor 24pol,473.89
+2025-09-18,Teclado Mecanico,575.71
+2025-09-18,Notebook Gamer,292.14
+2025-09-18,Monitor 24pol,755.4
+2025-09-18,SSD 1TB,122.8
+2025-09-19,Cadeira Gamer,530.35
+2025-09-19,Webcam Full HD,360.41
+2025-09-19,Cadeira Gamer,386.7
+2025-09-19,Teclado Mecanico,944.06
+2025-09-20,Notebook Gamer,147.44
+2025-09-21,Mouse Sem Fio,575.7
+2025-09-22,Cadeira Gamer,865.88
+2025-09-22,Mouse Sem Fio,693.09
+2025-09-22,Webcam Full HD,846.01
+2025-09-23,Fone Bluetooth,331.15
+2025-09-23,Webcam Full HD,486.23
+2025-09-23,Mouse Sem Fio,440.54
+2025-09-24,Monitor 24pol,51.89
+2025-09-24,Cadeira Gamer,732.8
+2025-09-24,Notebook Gamer,745.78
+2025-09-24,Cadeira Gamer,539.19
+2025-09-25,Notebook Gamer,443.49
+2025-09-25,Mouse Sem Fio,377.97
+2025-09-26,Caixa de Som,652.91
+2025-09-26,Fone Bluetooth,603.04
+2025-09-26,Caixa de Som,162.49
+2025-09-26,Caixa de Som,251.3
+2025-09-27,Cadeira Gamer,304.22
+2025-09-27,Cadeira Gamer,368.89
+2025-09-27,Mouse Sem Fio,761.92
+2025-09-28,SSD 1TB,563.86
+2025-09-28,Webcam Full HD,711.61
+2025-09-28,Notebook Gamer,717.04
+2025-09-28,Notebook Gamer,213.11
+2025-09-29,Smartphone X10,569.35
+2025-09-29,Fone Bluetooth,596.64
+2025-09-30,Notebook Gamer,520.92
+2025-10-01,Cadeira Gamer,185.7
+2025-10-02,Cadeira Gamer,776.56
+2025-10-02,Notebook Gamer,158.57
+2025-10-03,Cadeira Gamer,953.87
+2025-10-03,Caixa de Som,787.66
+2025-10-03,Notebook Gamer,630.77
+2025-10-04,Webcam Full HD,260.81
+2025-10-04,Fone Bluetooth,728.91
+2025-10-04,Teclado Mecanico,887.49
+2025-10-05,Webcam Full HD,765.01
+2025-10-05,SSD 1TB,491.8
+2025-10-06,Webcam Full HD,171.02
+2025-10-06,Fone Bluetooth,321.23
+2025-10-07,Fone Bluetooth,510.13
+2025-10-07,Smartphone X10,62.7
+2025-10-07,Fone Bluetooth,434.34
+2025-10-08,Webcam Full HD,64.73
+2025-10-08,SSD 1TB,316.84
+2025-10-09,SSD 1TB,505.3
+2025-10-09,Mouse Sem Fio,222.64
+2025-10-10,Monitor 24pol,120.4
+2025-10-10,Monitor 24pol,406.7
+2025-10-10,Webcam Full HD,813.62
+2025-10-10,Notebook Gamer,461.8
+2025-10-11,Fone Bluetooth,401.1
+2025-10-11,Caixa de Som,382.99
+2025-10-11,Fone Bluetooth,403.91
+2025-10-11,Fone Bluetooth,115.28
+2025-10-12,Caixa de Som,509.79
+2025-10-12,Smartphone X10,55.05
+2025-10-12,Monitor 24pol,678.6
+2025-10-13,Smartphone X10,778.19
+2025-10-13,SSD 1TB,604.53
+2025-10-13,Webcam Full HD,792.86
+2025-10-13,Monitor 24pol,764.16
+2025-10-14,Caixa de Som,63.9
+2025-10-14,Monitor 24pol,246.88
+2025-10-14,Notebook Gamer,727.57
+2025-10-15,Cadeira Gamer,762.48
+2025-10-15,Webcam Full HD,912.82
+2025-10-15,Mouse Sem Fio,770.78
+2025-10-16,Caixa de Som,564.56
+2025-10-16,Teclado Mecanico,859.96
+2025-10-16,Monitor 24pol,770.35
+2025-10-17,SSD 1TB,453.61
+2025-10-17,SSD 1TB,254.17
+2025-10-17,Caixa de Som,348.14
+2025-10-17,Mouse Sem Fio,279.43
+2025-10-18,Caixa de Som,176.97
+2025-10-18,Notebook Gamer,471.67
+2025-10-18,Caixa de Som,478.24
+2025-10-18,Smartphone X10,960.57
+2025-10-19,Mouse Sem Fio,556.59
+2025-10-20,Fone Bluetooth,834.62
+2025-10-20,Mouse Sem Fio,552.29
+2025-10-20,Notebook Gamer,489.96
+2025-10-21,Cadeira Gamer,678.87
+2025-10-21,Monitor 24pol,301.4
+2025-10-22,Cadeira Gamer,714.0
+2025-10-22,Monitor 24pol,228.34
+2025-10-22,Cadeira Gamer,133.97
+2025-10-23,Notebook Gamer,296.6
+2025-10-23,SSD 1TB,81.99
+2025-10-23,Notebook Gamer,885.23
+2025-10-23,Teclado Mecanico,281.23
+2025-10-24,SSD 1TB,865.21
+2025-10-25,Mouse Sem Fio,359.03
+2025-10-25,Webcam Full HD,905.91
+2025-10-25,SSD 1TB,996.35
+2025-10-25,SSD 1TB,834.14
+2025-10-26,SSD 1TB,597.87
+2025-10-26,Notebook Gamer,113.89
+2025-10-27,Fone Bluetooth,963.1
+2025-10-27,Fone Bluetooth,352.2
+2025-10-27,Caixa de Som,338.83
+2025-10-27,Monitor 24pol,592.6
+2025-10-28,Teclado Mecanico,587.87
+2025-10-28,Fone Bluetooth,347.14
+2025-10-28,Mouse Sem Fio,671.62
+2025-10-29,Mouse Sem Fio,642.56
+2025-10-29,Mouse Sem Fio,774.19
+2025-10-29,SSD 1TB,86.99
+2025-10-30,Caixa de Som,643.38
+2025-10-30,Fone Bluetooth,871.21
+2025-10-30,Fone Bluetooth,607.59
+2025-10-31,Monitor 24pol,991.15
+2025-11-01,Caixa de Som,591.01
+2025-11-01,Smartphone X10,599.9
+2025-11-01,Fone Bluetooth,181.51
+2025-11-02,SSD 1TB,637.6
+2025-11-02,Smartphone X10,651.42
+2025-11-02,Cadeira Gamer,495.82
+2025-11-03,Smartphone X10,667.03
+2025-11-04,Caixa de Som,729.35
+2025-11-05,Smartphone X10,394.31
+2025-11-06,Smartphone X10,944.61
+2025-11-06,SSD 1TB,208.99
+2025-11-07,Cadeira Gamer,706.34
+2025-11-08,Mouse Sem Fio,654.14
+2025-11-08,Webcam Full HD,198.4
+2025-11-08,Webcam Full HD,311.52
+2025-11-09,Notebook Gamer,600.74
+2025-11-09,SSD 1TB,480.27
+2025-11-09,Mouse Sem Fio,951.31
+2025-11-09,Mouse Sem Fio,107.57
+2025-11-10,Cadeira Gamer,480.9
+2025-11-10,Notebook Gamer,212.86
+2025-11-11,Mouse Sem Fio,887.53
+2025-11-11,Fone Bluetooth,605.27
+2025-11-11,Mouse Sem Fio,657.08
+2025-11-11,Monitor 24pol,955.86
+2025-11-12,Mouse Sem Fio,660.45
+2025-11-13,SSD 1TB,614.38
+2025-11-13,Caixa de Som,140.16
+2025-11-14,Notebook Gamer,676.09
+2025-11-14,Caixa de Som,888.77
+2025-11-14,SSD 1TB,886.92
+2025-11-14,SSD 1TB,626.5
+2025-11-15,SSD 1TB,322.19
+2025-11-15,Teclado Mecanico,812.51
+2025-11-15,Cadeira Gamer,997.38
+2025-11-16,Teclado Mecanico,638.04
+2025-11-16,Caixa de Som,943.73
+2025-11-16,Notebook Gamer,787.12
+2025-11-16,Cadeira Gamer,171.54
+2025-11-17,Cadeira Gamer,685.84
+2025-11-17,Teclado Mecanico,897.3
+2025-11-17,Cadeira Gamer,340.75
+2025-11-17,Notebook Gamer,574.28
+2025-11-18,Cadeira Gamer,267.9
+2025-11-18,Smartphone X10,250.25
+2025-11-19,Smartphone X10,121.08
+2025-11-19,Mouse Sem Fio,466.53
+2025-11-19,SSD 1TB,553.39
+2025-11-19,Caixa de Som,986.04
+2025-11-20,SSD 1TB,158.71
+2025-11-21,SSD 1TB,258.72
+2025-11-21,Cadeira Gamer,69.49
+2025-11-21,SSD 1TB,835.29
+2025-11-21,SSD 1TB,397.32
+2025-11-22,Monitor 24pol,903.33
+2025-11-22,Teclado Mecanico,787.96
+2025-11-22,Caixa de Som,122.66
+2025-11-22,Mouse Sem Fio,987.39
+2025-11-23,Cadeira Gamer,504.57
+2025-11-23,Smartphone X10,198.18
+2025-11-23,Cadeira Gamer,721.34
+2025-11-23,Mouse Sem Fio,636.36
+2025-11-24,SSD 1TB,642.8
+2025-11-24,SSD 1TB,309.96
+2025-11-25,Cadeira Gamer,469.66
+2025-11-25,Notebook Gamer,985.02
+2025-11-26,Webcam Full HD,104.13
+2025-11-26,Cadeira Gamer,447.68
+2025-11-27,Mouse Sem Fio,738.76
+2025-11-28,Notebook Gamer,848.1
+2025-11-28,Smartphone X10,869.09
+2025-11-28,Fone Bluetooth,348.18
+2025-11-28,SSD 1TB,561.12
+2025-11-29,Webcam Full HD,943.4
+2025-11-30,Teclado Mecanico,497.32
+2025-11-30,Smartphone X10,673.25
+2025-12-01,Mouse Sem Fio,866.8
+2025-12-01,Fone Bluetooth,436.46
+2025-12-01,Cadeira Gamer,361.82
+2025-12-01,Webcam Full HD,481.29
+2025-12-02,SSD 1TB,236.6
+2025-12-03,Notebook Gamer,216.72
+2025-12-04,Webcam Full HD,268.34
+2025-12-04,Caixa de Som,575.03
+2025-12-04,Mouse Sem Fio,403.56
+2025-12-05,Teclado Mecanico,834.43
+2025-12-05,SSD 1TB,223.7
+2025-12-05,Mouse Sem Fio,314.71
+2025-12-05,Mouse Sem Fio,257.77
+2025-12-06,Mouse Sem Fio,580.83
+2025-12-06,SSD 1TB,402.61
+2025-12-07,Fone Bluetooth,399.02
+2025-12-07,Caixa de Som,132.67
+2025-12-08,Teclado Mecanico,216.37
+2025-12-09,Webcam Full HD,290.01
+2025-12-10,Caixa de Som,545.86
+2025-12-11,Mouse Sem Fio,802.97
+2025-12-11,Monitor 24pol,645.96
+2025-12-11,Caixa de Som,762.75
+2025-12-12,Monitor 24pol,576.62
+2025-12-12,Notebook Gamer,239.53
+2025-12-13,Cadeira Gamer,913.01
+2025-12-13,Smartphone X10,276.24
+2025-12-13,Caixa de Som,326.89
+2025-12-13,SSD 1TB,247.16
+2025-12-14,Teclado Mecanico,717.36
+2025-12-14,Notebook Gamer,634.49
+2025-12-14,Webcam Full HD,772.4
+2025-12-15,Notebook Gamer,427.97
+2025-12-15,Cadeira Gamer,836.18
+2025-12-15,Smartphone X10,212.17
+2025-12-16,Teclado Mecanico,93.18
+2025-12-17,SSD 1TB,265.4
+2025-12-18,Caixa de Som,645.01
+2025-12-18,Monitor 24pol,167.23
+2025-12-18,Webcam Full HD,784.88
+2025-12-19,Notebook Gamer,466.27
+2025-12-19,Webcam Full HD,847.22
+2025-12-20,Fone Bluetooth,766.05
+2025-12-21,Webcam Full HD,229.68
+2025-12-21,Notebook Gamer,926.25
+2025-12-21,Webcam Full HD,710.84
+2025-12-21,Webcam Full HD,630.23
+2025-12-22,Fone Bluetooth,169.21
+2025-12-22,Cadeira Gamer,784.13
+2025-12-23,SSD 1TB,68.2
+2025-12-23,Teclado Mecanico,112.86
+2025-12-23,Caixa de Som,932.69
+2025-12-23,Teclado Mecanico,417.96
+2025-12-24,Fone Bluetooth,318.66
+2025-12-24,Mouse Sem Fio,447.65
+2025-12-24,SSD 1TB,327.89
+2025-12-24,Webcam Full HD,365.6
+2025-12-25,SSD 1TB,655.24
+2025-12-25,Fone Bluetooth,617.43
+2025-12-26,Fone Bluetooth,351.67
+2025-12-26,SSD 1TB,855.7
+2025-12-27,Fone Bluetooth,313.59
+2025-12-27,Teclado Mecanico,752.11
+2025-12-27,Monitor 24pol,317.54
+2025-12-28,Monitor 24pol,730.25
+2025-12-28,Caixa de Som,720.93
+2025-12-29,Caixa de Som,347.51
+2025-12-29,Fone Bluetooth,185.14
+2025-12-29,Fone Bluetooth,857.06
+2025-12-30,SSD 1TB,985.6
+2025-12-30,Smartphone X10,563.95
+2025-12-31,Monitor 24pol,724.63
+2025-12-31,Mouse Sem Fio,309.3
+2025-12-31,Smartphone X10,277.99
+2025-12-31,Webcam Full HD,374.35
